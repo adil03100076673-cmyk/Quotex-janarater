@@ -1,0 +1,6 @@
+{
+  "name": "Quotex AI Signals",
+  "description": "Premium AI-powered binary options signals bot with real-time predictions, accuracy indicators, and technical details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
